@@ -1,0 +1,90 @@
+{
+  "images": [
+    {
+      "id": "1",
+      "src": "/placeholder.svg",
+      "alt": "Fresh orange juice being poured",
+      "caption": "Freshly squeezed goodness",
+      "category": "drinks"
+    },
+    {
+      "id": "2",
+      "src": "/placeholder.svg",
+      "alt": "Classic kunafa with pistachios",
+      "caption": "Our signature kunafa",
+      "category": "desserts"
+    },
+    {
+      "id": "3",
+      "src": "/placeholder.svg",
+      "alt": "Café interior with warm lighting",
+      "caption": "Cozy vibes at Rasrider",
+      "category": "ambiance"
+    },
+    {
+      "id": "4",
+      "src": "/placeholder.svg",
+      "alt": "Colorful juice lineup",
+      "caption": "Rainbow of flavors",
+      "category": "drinks"
+    },
+    {
+      "id": "5",
+      "src": "/placeholder.svg",
+      "alt": "Chicken shawarma wrap",
+      "caption": "Wrapped perfection",
+      "category": "food"
+    },
+    {
+      "id": "6",
+      "src": "/placeholder.svg",
+      "alt": "Happy customers at the café",
+      "caption": "Good times, great taste",
+      "category": "ambiance"
+    },
+    {
+      "id": "7",
+      "src": "/placeholder.svg",
+      "alt": "Nutella kunafa closeup",
+      "caption": "Nutella dreams",
+      "category": "desserts"
+    },
+    {
+      "id": "8",
+      "src": "/placeholder.svg",
+      "alt": "Green detox juice",
+      "caption": "Healthy never tasted better",
+      "category": "drinks"
+    },
+    {
+      "id": "9",
+      "src": "/placeholder.svg",
+      "alt": "Outdoor seating area",
+      "caption": "Al fresco dining",
+      "category": "ambiance"
+    },
+    {
+      "id": "10",
+      "src": "/placeholder.svg",
+      "alt": "Baklava assortment",
+      "caption": "Sweet treats",
+      "category": "desserts"
+    },
+    {
+      "id": "11",
+      "src": "/placeholder.svg",
+      "alt": "Barista preparing drinks",
+      "caption": "Crafted with love",
+      "category": "ambiance"
+    },
+    {
+      "id": "12",
+      "src": "/placeholder.svg",
+      "alt": "Falafel wrap preparation",
+      "caption": "Fresh ingredients always",
+      "category": "food"
+    }
+  ],
+  "instagramHandle": "@rasrider1",
+  "instagramUrl": "https://instagram.com/rasrider1"
+}

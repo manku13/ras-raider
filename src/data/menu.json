@@ -1,0 +1,177 @@
+{
+  "categories": [
+    {
+      "id": "juices",
+      "name": "Fresh Juices",
+      "icon": "🍊",
+      "description": "Freshly squeezed, never concentrated"
+    },
+    {
+      "id": "desserts",
+      "name": "Kunafa & Desserts",
+      "icon": "🍰",
+      "description": "Traditional Middle Eastern sweetness"
+    },
+    {
+      "id": "wraps",
+      "name": "Sandwiches & Wraps",
+      "icon": "🌯",
+      "description": "Hearty bites for hungry souls"
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "name": "Citrus Sunrise",
+      "category": "juices",
+      "price": 149,
+      "currency": "₹",
+      "description": "Orange, grapefruit, and a hint of ginger",
+      "ingredients": ["Fresh Oranges", "Pink Grapefruit", "Ginger", "Honey"],
+      "image": "/placeholder.svg",
+      "isPopular": true,
+      "isVegan": true
+    },
+    {
+      "id": "2",
+      "name": "Green Detox",
+      "category": "juices",
+      "price": 169,
+      "currency": "₹",
+      "description": "Spinach, apple, cucumber, and mint",
+      "ingredients": ["Spinach", "Green Apple", "Cucumber", "Fresh Mint", "Lime"],
+      "image": "/placeholder.svg",
+      "isPopular": false,
+      "isVegan": true
+    },
+    {
+      "id": "3",
+      "name": "Mango Tango",
+      "category": "juices",
+      "price": 139,
+      "currency": "₹",
+      "description": "Alphonso mango with a splash of lime",
+      "ingredients": ["Alphonso Mango", "Lime", "Mint"],
+      "image": "/placeholder.svg",
+      "isPopular": true,
+      "isVegan": true
+    },
+    {
+      "id": "4",
+      "name": "Berry Blast",
+      "category": "juices",
+      "price": 179,
+      "currency": "₹",
+      "description": "Mixed berries with pomegranate",
+      "ingredients": ["Strawberries", "Blueberries", "Pomegranate", "Apple"],
+      "image": "/placeholder.svg",
+      "isPopular": false,
+      "isVegan": true
+    },
+    {
+      "id": "5",
+      "name": "Watermelon Mint",
+      "category": "juices",
+      "price": 119,
+      "currency": "₹",
+      "description": "Refreshing summer classic",
+      "ingredients": ["Watermelon", "Fresh Mint", "Lime"],
+      "image": "/placeholder.svg",
+      "isPopular": true,
+      "isVegan": true
+    },
+    {
+      "id": "6",
+      "name": "Classic Kunafa",
+      "category": "desserts",
+      "price": 199,
+      "currency": "₹",
+      "description": "Crispy shredded phyllo with cheese and syrup",
+      "ingredients": ["Phyllo Dough", "Akkawi Cheese", "Rose Syrup", "Pistachios"],
+      "image": "/placeholder.svg",
+      "isPopular": true,
+      "isVegan": false
+    },
+    {
+      "id": "7",
+      "name": "Nutella Kunafa",
+      "category": "desserts",
+      "price": 229,
+      "currency": "₹",
+      "description": "Our twist with Nutella filling",
+      "ingredients": ["Phyllo Dough", "Nutella", "Cream Cheese", "Hazelnuts"],
+      "image": "/placeholder.svg",
+      "isPopular": true,
+      "isVegan": false
+    },
+    {
+      "id": "8",
+      "name": "Mango Kunafa",
+      "category": "desserts",
+      "price": 249,
+      "currency": "₹",
+      "description": "Seasonal special with fresh mango",
+      "ingredients": ["Phyllo Dough", "Fresh Mango", "Cream", "Pistachios"],
+      "image": "/placeholder.svg",
+      "isPopular": false,
+      "isVegan": false
+    },
+    {
+      "id": "9",
+      "name": "Baklava Bites",
+      "category": "desserts",
+      "price": 149,
+      "currency": "₹",
+      "description": "Assorted mini baklava pieces",
+      "ingredients": ["Phyllo Layers", "Walnuts", "Pistachios", "Honey Syrup"],
+      "image": "/placeholder.svg",
+      "isPopular": false,
+      "isVegan": false
+    },
+    {
+      "id": "10",
+      "name": "Chicken Shawarma Wrap",
+      "category": "wraps",
+      "price": 189,
+      "currency": "₹",
+      "description": "Marinated chicken with garlic sauce",
+      "ingredients": ["Chicken", "Pickles", "Tomatoes", "Garlic Sauce", "Pita"],
+      "image": "/placeholder.svg",
+      "isPopular": true,
+      "isVegan": false
+    },
+    {
+      "id": "11",
+      "name": "Falafel Wrap",
+      "category": "wraps",
+      "price": 159,
+      "currency": "₹",
+      "description": "Crispy falafel with tahini",
+      "ingredients": ["Falafel", "Hummus", "Tahini", "Salad", "Pita"],
+      "image": "/placeholder.svg",
+      "isPopular": false,
+      "isVegan": true
+    },
+    {
+      "id": "12",
+      "name": "Paneer Tikka Wrap",
+      "category": "wraps",
+      "price": 179,
+      "currency": "₹",
+      "description": "Spiced paneer with mint chutney",
+      "ingredients": ["Paneer", "Bell Peppers", "Onions", "Mint Chutney", "Roti"],
+      "image": "/placeholder.svg",
+      "isPopular": true,
+      "isVegan": false
+    }
+  ],
+  "todaysSpecial": {
+    "id": "special-1",
+    "name": "Summer Mango Blast",
+    "description": "Fresh Alphonso mango with coconut water and basil seeds",
+    "originalPrice": 199,
+    "price": 149,
+    "currency": "₹",
+    "validUntil": "Today only!"
+  }
+}
